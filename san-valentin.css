@@ -1,0 +1,9 @@
+.San_Valentin {
+  Position: absolute;
+  Width: 90%;
+  Font-size: 2rem;
+  Font-Family: "Te amo"; 
+  Heigth: var(--letter-love);
+  Transform: translateX(-50%);
+  Background: var(--letter);
+}
